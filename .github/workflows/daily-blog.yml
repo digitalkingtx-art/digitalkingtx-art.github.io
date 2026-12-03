@@ -1,0 +1,46 @@
+# Drafts one SEO blog post every day and opens a pull request.
+# Nothing goes live until Bud merges the pull request (GitHub Pages then publishes it).
+# Needs: repo secret ANTHROPIC_API_KEY, and Settings > Actions > General >
+# "Allow GitHub Actions to create and approve pull requests" turned on.
+name: Daily blog draft
+
+on:
+  schedule:
+    - cron: "17 17 * * *"   # every day about 11 AM Chicago
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "anthropic>=2.14" markdown
+      - name: Write the post
+        id: write
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: echo "file=$(python tools/write_post.py)" >> "$GITHUB_OUTPUT"
+      - name: Build the site
+        run: python tools/build.py
+      - name: Open a pull request for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="blog/$(date +%F)"
+          git config user.name "Digital King bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add -A
+          git commit -m "Blog draft: ${{ steps.write.outputs.file }}"
+          git push -u origin "$branch"
+          gh pr create --title "Blog draft $(date +%F): ${{ steps.write.outputs.file }}" \
+            --body "Daily blog draft. Read it in Files changed, edit if needed, then merge to publish. Close the PR to skip it." \
+            --base main --head "$branch"

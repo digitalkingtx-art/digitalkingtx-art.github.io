@@ -1,0 +1,11 @@
+# One blog topic per line. The daily workflow takes the first line without [done].
+ChatGPT prompts for real estate listing descriptions (with examples)
+How nurses can use AI for charting without risking patient privacy
+Best free AI tools for teachers to save time on lesson planning
+Claude vs ChatGPT: which is better for everyday work
+How bookkeepers can use AI for month-end close
+How to write better AI prompts: the 4-part formula
+Free AI tools for YouTube creators: scripts, thumbnails and captions
+How to analyze a rental property deal in 5 minutes with a spreadsheet
+AI side hustles that actually work in 2027 (and the ones to avoid)
+How to spot AI scams: voice clones, deepfakes and fake support

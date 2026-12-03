@@ -1,0 +1,357 @@
+{
+ "updated": "2026-12-03",
+ "note": "One entry per product. The daily automation adds new products here as drafts (status: draft). Only status 'live' shows on the site. Add payhip, etsy, gumroad or amazon links under links as each store goes live; the first link listed is the main Buy button.",
+ "products": [
+  {
+   "id": "master-claude",
+   "title": "Master Claude AI",
+   "category": "AI Guides",
+   "price": 9.99,
+   "description": "Go from \"what do I even type?\" to using AI confidently for everyday work.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover.png?v=1785615476",
+   "status": "live",
+   "featured": true,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/master-claude"
+   }
+  },
+  {
+   "id": "the-ai-productivity-playbook",
+   "title": "The AI Productivity Playbook",
+   "category": "AI Guides",
+   "price": 9.99,
+   "description": "AI prompts and workflows built for freelancers and one-person businesses.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_3e39ceb7-a878-4100-aa5e-aca275800097.png?v=1785615784",
+   "status": "live",
+   "featured": true,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/the-ai-productivity-playbook"
+   }
+  },
+  {
+   "id": "the-ai-creator-cash-playbook-turn-ai-tools-into-real-income-streams",
+   "title": "The AI Creator Cash Playbook",
+   "category": "AI Guides",
+   "price": 14.99,
+   "description": "A no-fluff guide to building real income streams with AI tools.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_75672abf-2306-429d-b659-576d5fd8077f.png?v=1785615625",
+   "status": "live",
+   "featured": true,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/the-ai-creator-cash-playbook-turn-ai-tools-into-real-income-streams"
+   }
+  },
+  {
+   "id": "youtube-automation-done-right",
+   "title": "YouTube Automation, Done Right",
+   "category": "AI Guides",
+   "price": 9.99,
+   "description": "Build a faceless YouTube channel that adds real value instead of getting flagged as inauthentic.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_ef32f552-8a2f-4883-9a0a-e72a10194489.png?v=1785615699",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/youtube-automation-done-right"
+   }
+  },
+  {
+   "id": "ai-for-teachers-save-5-hours-a-week-digital-guide",
+   "title": "AI for Teachers: Save 5+ Hours a Week",
+   "category": "AI for Teachers",
+   "price": 9.99,
+   "description": "The plain-English guide to using AI for lesson plans, feedback and admin.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/AIforTeachers-BookCover.png?v=1785466928",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-for-teachers-save-5-hours-a-week-digital-guide"
+   }
+  },
+  {
+   "id": "ai-charting-documentation-shortcuts",
+   "title": "AI Charting & Documentation Shortcuts",
+   "category": "AI for Nurses",
+   "price": 9.99,
+   "description": "Finish your notes before you leave the floor, without risking patient privacy.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_45999de1-7476-4b2d-9a88-0af3130e54e3.png?v=1785714928",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-charting-documentation-shortcuts"
+   }
+  },
+  {
+   "id": "ai-patient-education-handouts-made-easy",
+   "title": "AI Patient Education Handouts, Made Easy",
+   "category": "AI for Nurses",
+   "price": 9.99,
+   "description": "Clear patient teaching materials in minutes, with your clinical review built in.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_3171f6f8-956e-418e-877e-7c240bdbbf7a.png?v=1785715438",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-patient-education-handouts-made-easy"
+   }
+  },
+  {
+   "id": "ai-for-charge-nurses-nurse-managers",
+   "title": "AI for Charge Nurses & Nurse Managers",
+   "category": "AI for Nurses",
+   "price": 9.99,
+   "description": "Smarter schedules, cleaner handoffs and less time buried in admin.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_1a62e000-854b-46c9-b02e-b21fcb0ee0d9.png?v=1785714994",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-for-charge-nurses-nurse-managers"
+   }
+  },
+  {
+   "id": "ai-study-companion-for-nursing-students",
+   "title": "AI Study Companion for Nursing Students",
+   "category": "AI for Nurses",
+   "price": 9.99,
+   "description": "Practise NCLEX-style clinical reasoning, not just memorisation.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_0c9647f6-f8fd-4e6f-a78c-2861f21e9c7a.png?v=1785715726",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-study-companion-for-nursing-students"
+   }
+  },
+  {
+   "id": "ai-career-income-growth-for-nurses",
+   "title": "AI Career & Income Growth for Nurses",
+   "category": "AI for Nurses",
+   "price": 9.99,
+   "description": "Resumes, certifications and income beyond the bedside, with AI as your assistant.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_18c16ba1-f000-434e-b7fc-a4c84b811668.png?v=1785714865",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-career-income-growth-for-nurses"
+   }
+  },
+  {
+   "id": "ai-listing-descriptions-that-sell",
+   "title": "AI Listing Descriptions That Sell",
+   "category": "AI for Real Estate",
+   "price": 9.99,
+   "description": "Scroll-stopping MLS copy in minutes, with fair housing guidance built in.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_1ff4919c-c442-4bd1-8031-6305774e42ab.png?v=1785715213",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-listing-descriptions-that-sell"
+   }
+  },
+  {
+   "id": "ai-lead-follow-up-client-nurture-systems",
+   "title": "AI Lead Follow-Up & Client Nurture Systems",
+   "category": "AI for Real Estate",
+   "price": 9.99,
+   "description": "Stop losing leads to slow responses and forgotten follow-ups.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_24483423-079d-4a54-ba87-fbf8ce320363.png?v=1785715072",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-lead-follow-up-client-nurture-systems"
+   }
+  },
+  {
+   "id": "ai-market-analysis-cma-reports-in-minutes",
+   "title": "AI Market Analysis & CMA Reports in Minutes",
+   "category": "AI for Real Estate",
+   "price": 9.99,
+   "description": "Turn hours of comp research into a client-ready pricing story.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_374e96c4-93a8-4fa8-a799-334c8a1d6726.png?v=1785715324",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-market-analysis-cma-reports-in-minutes"
+   }
+  },
+  {
+   "id": "ai-social-media-content-engine-for-agents",
+   "title": "AI Social Media & Content Engine for Agents",
+   "category": "AI for Real Estate",
+   "price": 9.99,
+   "description": "A 1-hour-a-week system for consistent content that generates leads.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_698140b8-f0ac-4740-a4d0-146930abb658.png?v=1785715645",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-social-media-content-engine-for-agents"
+   }
+  },
+  {
+   "id": "ai-transaction-coordination-assistant",
+   "title": "AI Transaction Coordination Assistant",
+   "category": "AI for Real Estate",
+   "price": 9.99,
+   "description": "Keep every file on track without drowning in paperwork.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_ff43919a-2ae3-4892-ade8-876c2357524d.png?v=1785715937",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-transaction-coordination-assistant"
+   }
+  },
+  {
+   "id": "ai-assisted-bank-reconciliation-categorization",
+   "title": "AI-Assisted Bank Reconciliation & Categorization",
+   "category": "AI for Bookkeepers",
+   "price": 9.99,
+   "description": "Cut hours of repetitive transaction work without compromising client data.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_6a60bc9c-7a40-4dcd-b0ca-990997f04c9c.png?v=1785714098",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-assisted-bank-reconciliation-categorization"
+   }
+  },
+  {
+   "id": "ai-client-communication-reporting",
+   "title": "AI Client Communication & Reporting",
+   "category": "AI for Bookkeepers",
+   "price": 9.99,
+   "description": "Turn raw numbers into plain-English reports clients actually read.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_adcdb16e-2162-4038-a0dd-3ce71cd094f8.png?v=1785714477",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-client-communication-reporting"
+   }
+  },
+  {
+   "id": "ai-client-onboarding-system-that-scales",
+   "title": "AI Client Onboarding System That Scales",
+   "category": "AI for Bookkeepers",
+   "price": 9.99,
+   "description": "A repeatable onboarding process clients trust from day one.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_c7a93735-9626-44de-8ea8-1ee9b76d92f7.png?v=1785714405",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-client-onboarding-system-that-scales"
+   }
+  },
+  {
+   "id": "ai-powered-month-end-close-workflow",
+   "title": "AI-Powered Month-End Close Workflow",
+   "category": "AI for Bookkeepers",
+   "price": 9.99,
+   "description": "A standard, repeatable close process that ends the monthly scramble.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_b25bb31d-a0ab-4f38-938d-757787ed218a.png?v=1785714009",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-powered-month-end-close-workflow"
+   }
+  },
+  {
+   "id": "ai-marketing-client-acquisition-for-bookkeepers",
+   "title": "AI Marketing & Client Acquisition for Bookkeepers",
+   "category": "AI for Bookkeepers",
+   "price": 9.99,
+   "description": "Grow past referrals with a repeatable outreach system.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/cover_340b4681-b728-4d26-b5f4-26419134cab0.png?v=1785713349",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/ai-marketing-client-acquisition-for-bookkeepers"
+   }
+  },
+  {
+   "id": "rental-property-deal-analyzer-pro-excel-google-sheets",
+   "title": "Rental Property Deal Analyzer Pro",
+   "category": "Spreadsheets & Planners",
+   "price": 39.0,
+   "description": "Cash flow, cash-on-cash return and cap rate in seconds. Excel + Google Sheets.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/201pcx6dxefve1ah057rmmsnegq6.png?v=1795990640",
+   "status": "live",
+   "featured": true,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/rental-property-deal-analyzer-pro-excel-google-sheets"
+   }
+  },
+  {
+   "id": "free-quick-rental-cash-flow-calculator-excel-google-sheets",
+   "title": "Quick Rental Cash Flow Calculator",
+   "category": "Spreadsheets & Planners",
+   "price": 0.0,
+   "description": "Is that rental making money? Find out in 60 seconds. Free.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/siv1zu9t7ngafhv6w84vn2vtmote.png?v=1795990640",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/free-quick-rental-cash-flow-calculator-excel-google-sheets"
+   }
+  },
+  {
+   "id": "undated-daily-weekly-monthly-planner-printable-digital-pdf",
+   "title": "Undated Daily, Weekly & Monthly Planner",
+   "category": "Spreadsheets & Planners",
+   "price": 9.0,
+   "description": "Plan a whole year without wasting a page. Printable + digital PDF.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/kv3meenx5hs0l3eiekt9atjeu7s2.png?v=1796155188",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/undated-daily-weekly-monthly-planner-printable-digital-pdf"
+   }
+  },
+  {
+   "id": "busy-mom-meal-planner-grocery-tracker-editable-spreadsheet-printable-pdf",
+   "title": "Busy Mom Meal Planner & Grocery Tracker",
+   "category": "Spreadsheets & Planners",
+   "price": 7.0,
+   "description": "Plan the week, shop once and stay on budget. Spreadsheet + PDF.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/01-cover.png?v=1796249644",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/busy-mom-meal-planner-grocery-tracker-editable-spreadsheet-printable-pdf"
+   }
+  },
+  {
+   "id": "kindergarten-math-worksheets-counting-addition-100-worksheets-answer-key",
+   "title": "Kindergarten Math Worksheets (100)",
+   "category": "Printables",
+   "price": 7.0,
+   "description": "100 worksheets from counting to simple addition, with an answer key.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/q3s6eislej9rkxrq659crlx4wxnn.png?v=1796326979",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/kindergarten-math-worksheets-counting-addition-100-worksheets-answer-key"
+   }
+  },
+  {
+   "id": "large-print-word-search-for-seniors-vol-1-printable-pdf",
+   "title": "Large Print Word Search for Seniors, Vol. 1",
+   "category": "Printables",
+   "price": 6.99,
+   "description": "Big 15 × 15 grids and word lists in large type. Printable PDF.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/wordsearch-thumb-1200x1200_3397ee64-a11d-416d-a963-8b7287981219.png?v=1796157228",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/large-print-word-search-for-seniors-vol-1-printable-pdf"
+   }
+  },
+  {
+   "id": "digital-product",
+   "title": "The Mirror We All Carry",
+   "category": "Books",
+   "price": 11.99,
+   "description": "A compassionate guide to narcissism, faith and the human condition.",
+   "image": "https://cdn.shopify.com/s/files/1/0676/3121/8897/files/TheMirrorWeAllCarry-BookCover.png?v=1785381665",
+   "status": "live",
+   "featured": false,
+   "links": {
+    "shopify": "https://ry0stp-n4.myshopify.com/products/digital-product"
+   }
+  }
+ ]
+}

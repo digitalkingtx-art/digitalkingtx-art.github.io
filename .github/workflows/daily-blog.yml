@@ -1,12 +1,13 @@
 # Drafts one SEO blog post every day and opens a pull request.
 # Nothing goes live until Bud merges the pull request (GitHub Pages then publishes it).
-# Needs: repo secret ANTHROPIC_API_KEY, and Settings > Actions > General >
-# "Allow GitHub Actions to create and approve pull requests" turned on.
+# The daily Claude run (scheduled task) writes the blog post each day, so this workflow
+# runs only when started by hand. To schedule it here instead, add the repo secret
+# ANTHROPIC_API_KEY, allow Actions to create pull requests, and uncomment the schedule.
 name: Daily blog draft
 
 on:
-  schedule:
-    - cron: "17 17 * * *"   # every day about 11 AM Chicago
+  # schedule:
+  #   - cron: "17 17 * * *"   # every day about 11 AM Chicago
   workflow_dispatch:
 
 permissions:

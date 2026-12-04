@@ -4,7 +4,7 @@ const SITE = {
   youtube: "https://www.youtube.com/@DigitalKing-e3v",
   shop: "https://ry0stp-n4.myshopify.com",
   // Add profile links here as they are confirmed; empty ones are hidden.
-  social: { YouTube: "https://www.youtube.com/@DigitalKing-e3v", TikTok: "", Instagram: "", Facebook: "", Pinterest: "" },
+  social: { YouTube: "https://www.youtube.com/@DigitalKing-e3v", TikTok: "https://www.tiktok.com/@digitalkingtx", Instagram: "https://www.instagram.com/digitalkingtx/", Facebook: "https://www.facebook.com/profile.php?id=61596978544523", Pinterest: "https://www.pinterest.com/digitalkingtx/" },
   // Klaviyo public (client-side) key and the "AI Starter Kit (free guide)" list.
   klaviyo: { company: "V6bNDg", list: "WTDQcG" },
 };

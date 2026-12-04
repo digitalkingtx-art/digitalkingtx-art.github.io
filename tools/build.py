@@ -41,6 +41,16 @@ HEAD = """<!doctype html>
 """
 
 
+# Organization data for search engines and AI answer engines (homepage only).
+ORG_LD = '<script type="application/ld+json">' + json.dumps({
+    "@context": "https://schema.org", "@type": "Organization", "name": "Digital King", "url": BASE,
+    "description": "AI guides, prompt packs and templates for nurses, teachers, real estate agents and bookkeepers.",
+    "sameAs": ["https://www.youtube.com/@DigitalKing-e3v", "https://www.tiktok.com/@digitalkingtx",
+               "https://www.instagram.com/digitalkingtx/", "https://www.pinterest.com/digitalkingtx/",
+               "https://www.facebook.com/profile.php?id=61596978544523",
+               "https://ry0stp-n4.myshopify.com"]}) + "</script>"
+
+
 def page(out, title, desc, body, rel="", ogtype="website", extra="", scripts=""):
     url = BASE + str(out.relative_to(ROOT)).replace("index.html", "")
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -68,7 +78,9 @@ def main():
     for src in sorted((ROOT / "_src/pages").glob("*.html")):
         f, body = meta(src.read_text(encoding="utf-8"))
         scripts = f.get("scripts", "")
-        urls.append(page(ROOT / src.name, f.get("title", "Digital King"), f.get("description", ""), body, scripts=scripts, rel="/" if src.name == "404.html" else ""))
+        extra = ORG_LD if src.name == "index.html" else ""
+        urls.append(page(ROOT / src.name, f.get("title", "Digital King"), f.get("description", ""), body, scripts=scripts,
+                         extra=extra, rel="/" if src.name == "404.html" else ""))
     posts = []
     for src in sorted((ROOT / "_src/blog").glob("*.md")):
         fm, md = front(src.read_text(encoding="utf-8"))

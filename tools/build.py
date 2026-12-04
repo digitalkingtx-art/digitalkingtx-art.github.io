@@ -47,6 +47,7 @@ ORG_LD = '<script type="application/ld+json">' + json.dumps({
     "description": "AI guides, prompt packs and templates for nurses, teachers, real estate agents and bookkeepers.",
     "sameAs": ["https://www.youtube.com/@DigitalKing-e3v", "https://www.tiktok.com/@digitalkingtx",
                "https://www.instagram.com/digitalkingtx/", "https://www.pinterest.com/digitalkingtx/",
+               "https://www.facebook.com/profile.php?id=61596978544523",
                "https://ry0stp-n4.myshopify.com"]}) + "</script>"
 
 
